@@ -26,6 +26,34 @@ const App = () => {
             <th>Date</th>
             <th>Action</th>
           </tr>
+          <tr className='[&>th]:font-md bg-gray-100 text-left text-md border-b border-gray-300'>
+            <th className='py-3 pl-2'>Server Cost</th>
+            <th>this is the description of my product</th>
+            <th>$500</th>
+            <th>2026 Dec 20</th>
+            <th>
+              <div className='flex gap-3'>
+                <button className='h-8 w-8 rounded bg-rose-500 text-white flex justify-center items-center hover:bg-rose-600 active:scale-105 transition-transform duration-300'><Trash2 /></button>
+                <button className='h-8 w-8 rounded bg-green-500 text-white flex justify-center items-center hover:bg-green-600 active:scale-105 transition-transform duration-300'><SquarePen /></button>
+              </div>
+            </th>
+          </tr>
+          <tr className='bg-gray-100 text-left border-b border-gray-300'>
+            <th className='py-3 pl-2'>Server Cost</th>
+            <th>this is the description of my product</th>
+            <th>$500</th>
+            <th>2026 Dec 20</th>
+            <th>
+              <div className='flex gap-3'>
+                <button className='h-8 w-8 rounded bg-rose-500 text-white flex justify-center items-center hover:bg-rose-600 active:scale-105 transition-transform duration-300'>
+                  <Trash2 />
+                </button>
+                <button className='h-8 w-8 rounded bg-green-500 text-white flex justify-center items-center hover:bg-green-600 active:scale-105 transition-transform duration-300'>
+                  <SquarePen />
+                </button>
+              </div>
+            </th>
+          </tr>
           <tr className='bg-gray-100 text-left text-md border-b border-gray-300'>
             <th className='py-3 pl-2'>Server Cost</th>
             <th>this is the description of my product</th>
@@ -38,6 +66,43 @@ const App = () => {
               </div>
             </th>
           </tr>
+          <tr className='bg-gray-100 text-left text-md border-b border-gray-300'>
+            <th className='py-3 pl-2'>Server Cost</th>
+            <th>this is the description of my product</th>
+            <th>$500</th>
+            <th>2026 Dec 20</th>
+            <th>
+              <div className='flex gap-3'>
+                <button className='h-8 w-8 rounded bg-rose-500 text-white flex justify-center items-center hover:bg-rose-600 active:scale-105 transition-transform duration-300'><Trash2 /></button>
+                <button className='h-8 w-8 rounded bg-green-500 text-white flex justify-center items-center hover:bg-green-600 active:scale-105 transition-transform duration-300'><SquarePen /></button>
+              </div>
+            </th>
+          </tr>
+          <tr className='bg-gray-100 text-left text-md border-b border-gray-300'>
+            <th className='py-3 pl-2'>Server Cost</th>
+            <th>this is the description of my product</th>
+            <th>$500</th>
+            <th>2026 Dec 20</th>
+            <th>
+              <div className='flex gap-3'>
+                <button className='h-8 w-8 rounded bg-rose-500 text-white flex justify-center items-center hover:bg-rose-600 active:scale-105 transition-transform duration-300'><Trash2 /></button>
+                <button className='h-8 w-8 rounded bg-green-500 text-white flex justify-center items-center hover:bg-green-600 active:scale-105 transition-transform duration-300'><SquarePen /></button>
+              </div>
+            </th>
+          </tr>
+          <tr className='bg-gray-100 text-left text-md border-b border-gray-300'>
+            <th className='py-3 pl-2'>Server Cost</th>
+            <th>this is the description of my product</th>
+            <th>$500</th>
+            <th>2026 Dec 20</th>
+            <th>
+              <div className='flex gap-3'>
+                <button className='h-8 w-8 rounded bg-rose-500 text-white flex justify-center items-center hover:bg-rose-600 active:scale-105 transition-transform duration-300'><Trash2 /></button>
+                <button className='h-8 w-8 rounded bg-green-500 text-white flex justify-center items-center hover:bg-green-600 active:scale-105 transition-transform duration-300'><SquarePen /></button>
+              </div>
+            </th>
+          </tr>
+          
         </table>
 
       </div>
