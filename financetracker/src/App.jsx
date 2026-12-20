@@ -1,4 +1,4 @@
-import { LayersPlus } from 'lucide-react';
+import { LayersPlus, SquarePen, Trash2 } from 'lucide-react';
 
 const App = () => {
   return (
@@ -18,6 +18,27 @@ const App = () => {
         type="text" 
         placeholder='Enter your Expense'/>
 
+        <table className='w-full my-4'>
+          <tr className='text-left text-white bg-indigo-500'>
+            <th className='py-2.5 pl-2'>Title</th>
+            <th >Description</th>
+            <th>Amount</th>
+            <th>Date</th>
+            <th>Action</th>
+          </tr>
+          <tr className='bg-gray-100 text-left text-md border-b border-gray-300'>
+            <th className='py-3 pl-2'>Server Cost</th>
+            <th>this is the description of my product</th>
+            <th>$500</th>
+            <th>2026 Dec 20</th>
+            <th>
+              <div className='flex gap-3'>
+                <button className='h-8 w-8 rounded bg-rose-500 text-white flex justify-center items-center hover:bg-rose-600 active:scale-105 transition-transform duration-300'><Trash2 /></button>
+                <button className='h-8 w-8 rounded bg-green-500 text-white flex justify-center items-center hover:bg-green-600 active:scale-105 transition-transform duration-300'><SquarePen /></button>
+              </div>
+            </th>
+          </tr>
+        </table>
 
       </div>
 
